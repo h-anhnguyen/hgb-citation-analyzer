@@ -1,15 +1,6 @@
 import re
 from collections import defaultdict,Counter
 
-
-
-
-
-
-
-
-
-
 with open("sample_hgb_text.txt","r",encoding="utf-8") as file:
  text = file.read()
 pattern = r"(§\s*(?:(?:\d+|[I|V|X]+|ff\.|Abs\.\s*\d+|Nr\.\s*\d+|[a-z])(?:\s*,\s*|\s+)?)+)\s+(HGB|GmbHG|AktG|BGB)"
