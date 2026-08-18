@@ -1,0 +1,65 @@
+(1) Der eingetragene Kaufmann Viktor Vogel kauft am 19.06.2020 bei der Sonnenbrillen-GmbH 2.000 Solar-Sonnenbrillen mit integrierter LED-Leseleuchte für sein Handelsgeschäft. Da das Wetter regnerisch ist, lagert er die am 20.06.2020 gelieferten Kartons im Lager ein, ohne die Ware zu prüfen. Als er die Brillen am 30.09.2020 verkaufen möchte, bemerkt er, dass einfache Sonnenbrillen ohne LED geliefert wurden. Er verlangt von der GmbH Nacherfüllung.
+
+Frage: Hat V einen Anspruch auf Nacherfüllung gegen die GmbH?
+
+Anspruchsgrundlage: § 434, 437 Nr. 1, 439 BGB
+
+Kaufvertrag? (+)
+
+Sachmangel, § 434 II, III BGB → Abweichung von der vertraglichen Vereinbarung liegt vor.
+
+Gefahrübergang (+) → Übergabe der Ware, § 446 BGB
+
+Anspruch entstanden?
+
+Beidseitiges Handelsgeschäft → V ist e.K., die GmbH ist Formkaufmann gemäß § 6 I HGB, § 13 GmbHG.
+
+Ablieferung und Mangelhaftigkeit (+)
+
+Offener Mangel (§ 377 II HGB): Rügepflicht bei Mängeln, die bei ordnungsgemäßer Untersuchung erkennbar sind.
+
+Der Mangel war sofort ersichtlich; eine Mängelprüfung war V zumutbar.
+
+Versäumte Rügefrist? Maßgeblich ist die Art des Mangels (offen vs. verdeckt).
+
+Redlichkeit des Verkäufers: Keine Hinweise auf ein vorsätzliches Handeln der GmbH.
+
+Anspruch untergegangen? § 377 II HGB greift.
+
+Ergebnis: Die Falschlieferung gilt als genehmigt. Der Nacherfüllungsanspruch ist untergegangen.
+
+(2) Der Kaufmann Karl erteilt seiner Angestellten Paula Prokura, trägt diese allerdings nicht im Handelsregister ein. Intern weist K die P an, Verträge mit Lieferanten nur bis zu einer Grenze von 50.000 € abzuschließen. P ignoriert die Anweisung und zeichnet einen Kaufvertrag über 100.000 €.
+
+Frage: Wird K durch diesen Vertrag wirksam verpflichtet?
+
+Ein wirksamer Vertragsschluss setzt voraus, dass K durch P gemäß § 164 I BGB wirksam vertreten wurde und Vertretungsmacht vorlag.
+
+Prokura wirksam erteilt? Ja, die Erteilung erfolgt durch ausdrückliche Erklärung des Inhabers. Die Handelsregistereintragung wirkt bloß deklaratorisch.
+
+Umfang der Prokura?
+
+Erstreckt sich auf alle gerichtlichen und außergerichtlichen Geschäfte und Rechtshandlungen, die der Betrieb eines Handelsgewerbes mit sich bringt (Ausnahme: Veräußerung/Belastung von Grundstücken, § 49 I HGB).
+
+Beschränkungen des Umfangs sind Dritten gegenüber unwirksam, § 50 I HGB.
+
+Die von K festgelegte Betragsgrenze wirkt ausschließlich im Innenverhältnis.
+
+Die Vertretungsmacht der P ergibt sich somit aus §§ 49 ff. HGB.
+
+Ergebnis: K wurde durch P wirksam vertreten. Der Kaufvertrag über 100.000 € ist wirksam.
+
+(5) Können ein Handelsgeschäft (Unternehmen) und die dazugehörige Firma getrennt voneinander auf einen Erwerber übertragen werden?
+
+Das Unternehmen kann ohne die Firma übertragen werden. Dies ergibt sich aus §§ 22, 24 HGB; die Entscheidung über die Fortführung der bisherigen Firma obliegt dem bisherigen Geschäftsinhaber.
+
+Eine Übertragung der Firma ohne das dazugehörige Unternehmen ist gemäß § 23 HGB zum Schutz des Rechtsverkehrs unzulässig.
+
+(6) Thomas Tanner ist zusammen mit seinem Partner Ben Berg Gesellschafter der Tanner & Berg Finanzberatung OHG. Thomas Tanner beabsichtigt, aus der Gesellschaft auszutreten.
+
+Frage: Welche rechtlichen Konsequenzen hat das Ausscheiden auf die Fortführung der Firma?
+
+Die Fortführung der Firma richtet sich nach den §§ 22, 24 HGB.
+
+Scheidet Tanner als Gesellschafter aus, kann er nach § 24 HGB bestimmen, ob sein Name weiterhin in der Firmenbezeichnung geführt werden darf. Verweigert er die Zustimmung, muss der Firmenname geändert werden.
+
+Durch das Ausscheiden des zweiten Gesellschafters erlischt die OHG, da diese zwingend aus mindestens zwei Personen bestehen muss. Berg führt das Gewerbe als Einzelkaufmann (e.K.) weiter. Infolgedessen muss der Rechtsformzusatz nach § 19 HGB angepasst werden.
